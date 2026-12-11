@@ -1,0 +1,21 @@
+{
+  "title": "Beyond Leaderboard Gains: code and derived data for a leakage- and label-noise-aware re-evaluation of disaster tweet classifiers",
+  "upload_type": "software",
+  "description": "Notebooks, derived data (tweet IDs, resolved labels, duplicate groups, fold assignments, a 300-tweet label audit and out-of-fold model scores) and result tables for the paper 'Beyond Leaderboard Gains: A Leakage- and Label-Noise-Aware Re-evaluation of Disaster Tweet Classifiers and Large Language Models'. No tweet text is redistributed.",
+  "creators": [
+    {
+      "name": "Jihad, Suhad Hatim",
+      "affiliation": "University of Babylon"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "disaster tweets",
+    "crisis informatics",
+    "data leakage",
+    "label noise",
+    "large language models",
+    "evaluation methodology"
+  ]
+}

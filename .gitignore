@@ -1,0 +1,8 @@
+data/raw/*
+!data/raw/.gitkeep
+outputs/
+*.pt
+*.safetensors
+__pycache__/
+.ipynb_checkpoints/
+.env

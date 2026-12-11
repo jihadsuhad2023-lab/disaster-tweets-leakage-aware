@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived data, please cite it as below."
+title: "Beyond Leaderboard Gains: code and derived data for a leakage- and label-noise-aware re-evaluation of disaster tweet classifiers"
+type: software
+authors:
+  - family-names: "Jihad"
+    given-names: "Suhad Hatim"
+    affiliation: "University of Babylon"
+version: "1.0.0"
+date-released: "2026-12-05"
+license: MIT
+repository-code: "https://github.com/[GITHUB-USER]/disaster-tweets-leakage-aware"
+keywords:
+  - disaster tweets
+  - crisis informatics
+  - data leakage
+  - label noise
+  - large language models
+  - evaluation methodology
