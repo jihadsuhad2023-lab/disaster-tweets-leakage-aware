@@ -1,0 +1,25 @@
+{
+  "best_text_encoder_by_inner_val": "CrisisTransformers",
+  "stack_temperature": 1.006,
+  "common_subset_size": 6863,
+  "gate_mean": 0.5603,
+  "cl_source": "Stack (A+B+C)",
+  "cl_thresholds": [
+    0.8013,
+    0.7099
+  ],
+  "cl_flagged_n": 498,
+  "cl_flagged_pct": 7.26,
+  "cl_flagged_pct_by_class": {
+    "0": 3.83,
+    "1": 12.28
+  },
+  "audit_annotators": [
+    "A",
+    "B"
+  ],
+  "audit_pairwise_cohen_kappa": {
+    "A-B": 0.3499
+  },
+  "audit_label_error_pct": 47.33
+}

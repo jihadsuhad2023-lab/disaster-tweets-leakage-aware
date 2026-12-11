@@ -1,0 +1,11 @@
+{
+  "ig_tweets": 1000,
+  "ig_median_completeness_gap": 0.07308351993560791,
+  "ig_share_text": 0.8085656762123108,
+  "ig_share_meta": 0.10688358545303345,
+  "ig_share_keyword": 0.08455073833465576,
+  "aopc_comp_ig": 0.14216003964344662,
+  "aopc_comp_rand": 0.04626475439096491,
+  "aopc_suff_ig": 0.10249536656774581,
+  "aopc_suff_rand": 0.20691415518522263
+}
