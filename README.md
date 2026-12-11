@@ -7,8 +7,7 @@ Code, derived data and results for the paper:
 
 Code: Suhad Hatim Jihad (University of Babylon).
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25104185.svg)](https://doi.org/10.5281/zenodo.25104185)
 ## What this repository contains
 
 The Kaggle *Natural Language Processing with Disaster Tweets* benchmark contains exact duplicates, near-duplicates, conflicting labels and a substantial share of wrong labels. This repository has the full pipeline we used to measure how much these problems change reported scores, and to re-evaluate lexical models, fine-tuned encoders, fusion models, a stacked ensemble, open LLMs and the LACE encoder on identical group-aware folds.
